@@ -25,7 +25,9 @@ setup(
     #aqui voce torna o arquivo executavel em ROS2 --- > Precisa colocar o caminho dele e o nome da funcao
     entry_points={
         'console_scripts': [
-            "py_node = my_py_pkg.my_first_node:main"
+            "py_node = my_py_pkg.my_first_node:main",
+            "robot_news_station = my_py_pkg.robot_news_station:main"
         ],
+
     },
 )
